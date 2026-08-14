@@ -8,7 +8,7 @@ rigorous focus on data validation and quality assurance.
 
 ## 📌 Featured Projects
 
-### [CityPulse — Weather Analytics Pipeline](https://github.com/your-username/citypulse)
+### [CityPulse — Weather Analytics Pipeline](https://github.com/Zuhra-Asheer/citypulse)
 An end-to-end data engineering pipeline (Extract → Buffer → Load → Transform → Analyse) built with Docker Compose, Apache Airflow, Apache Kafka, PySpark, and PostgreSQL. Ingests live weather data hourly, streams it through Kafka, and transforms it into an analytics-ready warehouse.
 `Docker` `Airflow` `Kafka` `PySpark` `PostgreSQL`
 
