@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Zuhra 👋
 
-<!--
-**Zuhra-Asheer/Zuhra-Asheer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Science undergraduate with hands-on experience in data analysis, dashboard development, and quantitative 
+research. Proficient in Python for data manipulation and automation, alongside SQL for data extraction, filtering, 
+and aggregation. Skilled in constructing interactive visualizations in Power BI and leveraging the Microsoft 
+ecosystem to streamline data workflows. Demonstrates strong presentation and communication skills with a 
+rigorous focus on data validation and quality assurance.
 
-Here are some ideas to get you started:
+## 📌 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [CityPulse — Weather Analytics Pipeline](https://github.com/your-username/citypulse)
+An end-to-end data engineering pipeline (Extract → Buffer → Load → Transform → Analyse) built with Docker Compose, Apache Airflow, Apache Kafka, PySpark, and PostgreSQL. Ingests live weather data hourly, streams it through Kafka, and transforms it into an analytics-ready warehouse.
+`Docker` `Airflow` `Kafka` `PySpark` `PostgreSQL`
+
+### [Project Two Name](https://github.com/your-username/project-two)
+[One-line description]
+
+## 🛠️ Skills
+[Languages/tools you want to highlight]
+
+## 📫 Contact
+[zuhrabinthasheer@gmail.com / LinkedIn, optional]
