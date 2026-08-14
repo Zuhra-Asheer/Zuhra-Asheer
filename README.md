@@ -12,8 +12,8 @@ rigorous focus on data validation and quality assurance.
 An end-to-end data engineering pipeline (Extract → Buffer → Load → Transform → Analyse) built with Docker Compose, Apache Airflow, Apache Kafka, PySpark, and PostgreSQL. Ingests live weather data hourly, streams it through Kafka, and transforms it into an analytics-ready warehouse.
 `Docker` `Airflow` `Kafka` `PySpark` `PostgreSQL`
 
-### [Project Two Name](https://github.com/your-username/project-two)
-[One-line description]
+### [Tourism Demand Forecasting in Sri Lanka](https://github.com/Zuhra-Asheer/tourism-demand-forecasting-sri-lanka)
+Tourism demand forecasting in Sri Lanka using SARIMA, SARIMAX, Google Trends, DTW and XGBoost.
 
 ## 🛠️ Skills
 [Languages/tools you want to highlight]
